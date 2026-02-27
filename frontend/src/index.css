@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.875rem;
+
+    /* Pastel planner palette */
+    --background: 0.98 0.008 85;
+    --foreground: 0.22 0.03 280;
+
+    --card: 1 0 0;
+    --card-foreground: 0.22 0.03 280;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.03 280;
+
+    --primary: 0.62 0.18 340;
+    --primary-foreground: 1 0 0;
+
+    --secondary: 0.94 0.04 200;
+    --secondary-foreground: 0.22 0.03 280;
+
+    --muted: 0.95 0.02 85;
+    --muted-foreground: 0.52 0.04 280;
+
+    --accent: 0.88 0.12 85;
+    --accent-foreground: 0.22 0.03 280;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+
+    --border: 0.88 0.04 85;
+    --input: 0.92 0.03 85;
+    --ring: 0.62 0.18 340;
+
+    --chart-1: 0.62 0.18 340;
+    --chart-2: 0.68 0.16 200;
+    --chart-3: 0.75 0.14 85;
+    --chart-4: 0.65 0.18 160;
+    --chart-5: 0.72 0.16 50;
+
+    --sidebar: 0.97 0.01 85;
+    --sidebar-foreground: 0.22 0.03 280;
+    --sidebar-primary: 0.62 0.18 340;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.04 200;
+    --sidebar-accent-foreground: 0.22 0.03 280;
+    --sidebar-border: 0.88 0.04 85;
+    --sidebar-ring: 0.62 0.18 340;
+
+    /* Planner theme tokens */
+    --planner-coral: oklch(0.72 0.18 28);
+    --planner-mint: oklch(0.82 0.12 165);
+    --planner-lavender: oklch(0.82 0.1 290);
+    --planner-yellow: oklch(0.92 0.14 95);
+    --planner-sky: oklch(0.84 0.1 220);
+    --planner-peach: oklch(0.88 0.1 55);
+  }
+
+  .dark {
+    --background: 0.16 0.02 280;
+    --foreground: 0.95 0.01 85;
+    --card: 0.2 0.02 280;
+    --card-foreground: 0.95 0.01 85;
+    --popover: 0.22 0.02 280;
+    --popover-foreground: 0.95 0.01 85;
+    --primary: 0.72 0.18 340;
+    --primary-foreground: 0.16 0.02 280;
+    --secondary: 0.28 0.04 280;
+    --secondary-foreground: 0.95 0.01 85;
+    --muted: 0.26 0.03 280;
+    --muted-foreground: 0.65 0.04 280;
+    --accent: 0.32 0.06 85;
+    --accent-foreground: 0.95 0.01 85;
+    --destructive: 0.704 0.191 22.216;
+    --destructive-foreground: 0.16 0.02 280;
+    --border: 1 0 0 / 10%;
+    --input: 1 0 0 / 15%;
+    --ring: 0.72 0.18 340;
+    --sidebar: 0.2 0.02 280;
+    --sidebar-foreground: 0.95 0.01 85;
+    --sidebar-primary: 0.72 0.18 340;
+    --sidebar-primary-foreground: 0.16 0.02 280;
+    --sidebar-accent: 0.28 0.04 280;
+    --sidebar-accent-foreground: 0.95 0.01 85;
+    --sidebar-border: 1 0 0 / 10%;
+    --sidebar-ring: 0.72 0.18 340;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Nunito', sans-serif;
+  }
+}
+
+/* ── Color Scheme Themes ─────────────────────────────────────── */
+.theme-warm {
+  --primary: 0.62 0.2 28;
+  --accent: 0.88 0.14 55;
+  --secondary: 0.94 0.06 55;
+  --ring: 0.62 0.2 28;
+}
+.theme-cool {
+  --primary: 0.58 0.18 240;
+  --accent: 0.84 0.1 200;
+  --secondary: 0.92 0.06 220;
+  --ring: 0.58 0.18 240;
+}
+.theme-vibrant {
+  --primary: 0.62 0.22 340;
+  --accent: 0.82 0.18 85;
+  --secondary: 0.9 0.08 160;
+  --ring: 0.62 0.22 340;
+}
+.theme-neutral {
+  --primary: 0.42 0.06 280;
+  --accent: 0.88 0.04 85;
+  --secondary: 0.94 0.02 85;
+  --ring: 0.42 0.06 280;
+}
+
+/* ── Background Themes ───────────────────────────────────────── */
+.bg-theme-floral {
+  background-image:
+    radial-gradient(circle at 10% 20%, oklch(0.95 0.06 340 / 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, oklch(0.95 0.06 160 / 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, oklch(0.97 0.04 85 / 0.6) 0%, transparent 60%);
+}
+.bg-theme-minimal {
+  background-image: none;
+  background-color: oklch(0.98 0.005 85);
+}
+.bg-theme-galaxy {
+  background-image:
+    radial-gradient(ellipse at 20% 30%, oklch(0.55 0.18 280 / 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, oklch(0.55 0.18 340 / 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, oklch(0.2 0.04 280 / 0.8) 0%, transparent 70%);
+}
+.bg-theme-pastel {
+  background-image:
+    linear-gradient(135deg, oklch(0.96 0.06 340 / 0.3) 0%, oklch(0.96 0.06 200 / 0.3) 50%, oklch(0.96 0.08 85 / 0.3) 100%);
+}
+.bg-theme-watercolor {
+  background-image:
+    radial-gradient(ellipse at 0% 0%, oklch(0.92 0.1 55 / 0.5) 0%, transparent 50%),
+    radial-gradient(ellipse at 100% 100%, oklch(0.88 0.1 200 / 0.5) 0%, transparent 50%),
+    radial-gradient(ellipse at 100% 0%, oklch(0.9 0.1 340 / 0.4) 0%, transparent 40%);
+}
+
+/* ── Font Styles ─────────────────────────────────────────────── */
+.font-playful {
+  font-family: 'Quicksand', sans-serif;
+}
+.font-elegant {
+  font-family: 'Playfair Display', serif;
+}
+.font-modern {
+  font-family: 'Nunito', sans-serif;
+}
+
+/* ── Planner Card Styles ─────────────────────────────────────── */
+.planner-card {
+  background-color: oklch(var(--card));
+  border-radius: calc(var(--radius) + 8px);
+  box-shadow: 0 2px 12px -2px rgba(0, 0, 0, 0.06);
+  border: 1px solid oklch(var(--border) / 0.6);
+}
+
+.planner-day-cell {
+  position: relative;
+  border-radius: calc(var(--radius) - 2px);
+  border: 1px solid oklch(var(--border) / 0.4);
+  background-color: oklch(var(--card) / 0.8);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  min-height: 80px;
+}
+
+.planner-day-cell:hover {
+  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.1);
+  border-color: oklch(var(--primary) / 0.4);
+  transform: scale(1.02);
+}
+
+.planner-day-cell.placement-mode:hover {
+  border: 2px solid oklch(var(--primary));
+  background-color: oklch(var(--primary) / 0.1);
+  cursor: crosshair;
+}
+
+.planner-day-cell.today {
+  border-color: oklch(var(--primary) / 0.6);
+  background-color: oklch(var(--primary) / 0.05);
+}
+
+.planner-day-cell.outside-range {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(var(--muted-foreground) / 0.3);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(var(--muted-foreground) / 0.5);
+}
+
+/* ── Animations ──────────────────────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-pop-in {
+  animation: pop-in 0.2s ease-out forwards;
+}

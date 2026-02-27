@@ -1,0 +1,19 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH pastel planner color palette, theme classes for background/color/font themes, and planner utility classes — all `@apply` directives now use only plain Tailwind classes without opacity modifiers (opacity-modified values moved to raw CSS using `oklch()` with `/` syntax).",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Quicksand, Nunito, Playfair Display), planner color tokens, enhanced border-radius scale, and custom shadow utilities.",
+  "frontend/src/context/CustomizationContext.tsx": "React context that fetches and persists customization settings (planner name, background theme, color scheme, font style) from the backend, applying CSS theme classes to the document root in real-time.",
+  "frontend/src/context/StickerPlacementContext.tsx": "React context managing sticker placement mode state, tracking the selected sticker ID and providing methods to enter/exit placement mode and place stickers on calendar dates.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for backend operations including user profile CRUD, planner entry CRUD, sticker management, and sticker placement retrieval with proper cache invalidation.",
+  "frontend/src/lib/stickers.ts": "Static definitions for 96+ stickers across 8 categories, subject color mappings, subject list, planner date range constants, and date utility functions.",
+  "frontend/src/lib/seedStickers.ts": "Utility function to seed the backend with all predefined stickers if they haven't been added yet, comparing existing sticker IDs to avoid duplicates.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog that prompts first-time users to enter their name, preventing flash by checking isFetched state before showing.",
+  "frontend/src/components/LoginScreen.tsx": "Full-page login screen with planner cover image, feature highlights, and Internet Identity login button.",
+  "frontend/src/components/TaskForm.tsx": "Form component for creating and editing planner entries with subject dropdown, title input, and notes textarea with validation.",
+  "frontend/src/components/DailyDetailView.tsx": "Modal dialog showing all tasks for a selected date with completion checkboxes, edit/delete actions, progress bar, and inline task form.",
+  "frontend/src/components/StickerCollectionPanel.tsx": "Side sheet panel displaying 96+ stickers in a tabbed grid by category, with sticker selection triggering placement mode and automatic backend seeding.",
+  "frontend/src/components/CustomizationPanel.tsx": "Side sheet panel for customizing planner name, background theme (5 options), color scheme (4 options), and font style (3 options) with real-time preview and backend persistence.",
+  "frontend/src/components/MonthlyCalendar.tsx": "Monthly calendar grid component showing March 2026–February 2027 with task counts, completion progress bars, placed stickers per date cell, and sticker placement mode integration.",
+  "frontend/src/components/AppHeader.tsx": "Sticky header with planner title, stickers/customize action buttons, and user dropdown menu with logout.",
+  "frontend/src/components/PlannerStats.tsx": "Stats bar showing total tasks, completed tasks, subject count, and overall completion percentage.",
+  "frontend/src/App.tsx": "Root app component with CustomizationProvider and StickerPlacementProvider wrapping an AuthGuard that handles login state, profile setup modal, and the main PlannerApp with calendar, modals, and footer."
+}

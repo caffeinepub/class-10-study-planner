@@ -1,0 +1,191 @@
+{
+  "kind": "build_request",
+  "title": "Class 10 Study Planner (March 2026 – February 2027) with Customization & Sticker Collection",
+  "projectName": "Study Planner 10th",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend data model and API to store planner entries (date, subject, task title, notes, completion status) scoped to the date range March 2026 through February 2027. Support CRUD operations for planner entries.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "planner for March 2026 to February 2027 for class 10th for study"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend accepts and persists planner entries with date, subject, task title, notes, and completion status fields.",
+        "Only dates from March 1 2026 to February 28 2027 are accepted.",
+        "Entries can be created, read, updated, and deleted via the actor interface."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a backend data model and API to store user customization settings including planner name/title, selected background theme, color scheme preferences, and font style choice. Support reading and updating these settings.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "with my own customisation"
+        ]
+      },
+      "acceptanceCriteria": [
+        "User customization settings (planner title, background theme, color scheme, font style) are persisted in the backend.",
+        "Settings can be retrieved and updated via the actor interface."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a backend data model and API to store the user's sticker collection. Each sticker should have an id, name, emoji or image reference, and category. Support adding stickers to the collection, listing all available stickers, and saving sticker placements on specific planner dates (sticker id + date + position).",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "endless sticker collection"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A predefined large set (50+) of stickers across multiple categories (subjects, moods, achievements, decorative) is available.",
+        "User can save which stickers are placed on which dates with position data.",
+        "Sticker placements can be added, retrieved by date, and removed."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build a monthly calendar view as the main screen displaying the 12-month span from March 2026 to February 2027. Each date cell should show task count, completion indicators, and any stickers placed on that date. Allow navigation between months.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "planner for March 2026 to February 2027 for class 10th for study"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 12 months from March 2026 to February 2027 are navigable.",
+        "Each date cell shows task count, a completion progress indicator, and placed stickers.",
+        "User can navigate forward and backward between months.",
+        "Dates outside the planner range are visually disabled."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build a daily detail view that opens when a user taps a date cell. It should display all planner entries for that date with subject labels, task titles, notes, and a checkbox for completion. Allow adding, editing, and deleting tasks for the selected date.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "planner for March 2026 to February 2027 for class 10th for study"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Tapping a date opens a detail panel/modal showing all tasks for that day.",
+        "Each task shows subject, title, notes, and a completion checkbox.",
+        "User can add a new task, edit an existing task, or delete a task from the daily view.",
+        "Completion status updates are reflected immediately in the calendar view."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build a Customization panel where the user can set their planner's title/name, choose a background theme (e.g., floral, minimal, galaxy, pastel), select a color scheme, and pick a font style. Changes should apply globally to the planner UI and be persisted.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "with my own customisation"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Customization panel is accessible from a settings or profile button.",
+        "User can set a custom planner title that appears on the header.",
+        "At least 5 background themes and 4 color schemes are available to choose from.",
+        "At least 3 font style options are available.",
+        "Selected customization is saved and restored on next app load.",
+        "The entire app UI updates in real-time when a customization is changed."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Build an Sticker Collection panel that displays a browsable grid of all available stickers organized by category (e.g., Subjects, Achievements, Moods, Seasonal, Decorative). User can pick a sticker and then tap a date on the calendar to place it. Placed stickers appear on the calendar date cells. Stickers can be removed from dates.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "endless sticker collection"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sticker panel shows stickers grouped by category with a tab or filter bar.",
+        "At least 60 sticker options (emoji-based or illustrated) are available across categories.",
+        "User can select a sticker and place it on any date by tapping the date cell.",
+        "Placed stickers are visible on calendar date cells.",
+        "User can remove a sticker from a date by long-pressing or tapping a remove icon on the placed sticker.",
+        "Sticker placements persist after page reload."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a vibrant, youthful, and motivational visual theme across the entire app. Use a pastel-meets-stationery aesthetic with warm accent colors (e.g., coral, mint, soft yellow), rounded cards, playful typography, and a layout reminiscent of a real physical planner/journal. Ensure the design is consistent throughout all views.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "App has a cohesive color palette with warm pastel tones and at least one vibrant accent color.",
+        "Cards, buttons, and date cells use rounded corners and soft shadows.",
+        "Typography is friendly and readable (not a generic sans-serif only).",
+        "The layout feels like a physical planner/journal notebook.",
+        "Design is consistent across calendar view, daily view, customization panel, and sticker panel."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Generate and render a decorative planner cover/hero banner image used at the top of the app and on the landing/home screen.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A generated planner cover image is displayed prominently on the app header or home screen.",
+        "Image is served from frontend/public/assets/generated."
+      ]
+    }
+  ],
+  "constraints": [
+    "The planner date range is strictly March 1, 2026 to February 28, 2027. No dates outside this range should be enterable or displayed as active.",
+    "All data must be persisted in the Motoko backend actor; no external databases.",
+    "Immutable frontend paths (hooks, ui components, main.tsx) must not be modified."
+  ],
+  "nonGoals": [
+    "No real-time collaboration or multi-user support.",
+    "No teacher or parent accounts; single-user planner only.",
+    "No integration with external calendar services (Google Calendar, etc.).",
+    "No mobile app (React Native); web only.",
+    "No AI-generated study plans or recommendations."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Colorful pastel planner cover illustration with stationery items (notebooks, pencils, stars, flowers) and the text '10th Grade Study Planner 2026–2027' in a hand-lettered style (planner-cover.dim_1200x400.png)",
+      "Small cute subject icon set: Math, Science, English, History, Geography, each as a rounded badge illustration (subject-icons.dim_512x512.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A Class 10 student study planner app covering March 2026 to February 2027, with custom personalization options and an endless sticker collection feature.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Colorful pastel planner cover illustration with stationery items (notebooks, pencils, stars, flowers) and the text '10th Grade Study Planner 2026–2027' in a hand-lettered style (planner-cover.dim_1200x400.png)\n- Small cute subject icon set: Math, Science, English, History, Geography, each as a rounded badge illustration (subject-icons.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-build-a-monthly-calendar-view-as-the-main-screen-displaying-the-12-month-span-from-march-2026-to-february-2027-each-date-cell-should-show-task-count-completion-indicators-and-any-stickers-placed-on-that-date-allow-navigation-between-months",
+      "title": "Build a monthly calendar view as the main screen displaying the 12-month span from March 2026 to February 2027. Each date cell should show task count, completion indicators, and any stickers placed on that date. Allow navigation between months.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-daily-detail-view-that-opens-when-a-user-taps-a-date-cell-it-should-display-all-planner-entries-for-that-date-with-subject-labels-task-titles-notes-and-a-checkbox-for-completion-allow-adding-editing-and-deleting-tasks-for-the-selected-date",
+      "title": "Build a daily detail view that opens when a user taps a date cell. It should display all planner entries for that date with subject labels, task titles, notes, and a checkbox for completion. Allow adding, editing, and deleting tasks for the selected date.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-customization-panel-where-the-user-can-set-their-planner-s-title-name-choose-a-background-theme-e-g-floral-minimal-galaxy-pastel-select-a-color-scheme-and-pick-a-font-style-changes-should-apply-globally-to-the-planner-ui-and-be-persisted",
+      "title": "Build a Customization panel where the user can set their planner's title/name, choose a background theme (e.g., floral, minimal, galaxy, pastel), select a color scheme, and pick a font style. Changes should apply globally to the planner UI and be persisted.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-sticker-collection-panel-that-displays-a-browsable-grid-of-all-available-stickers-organized-by-category-e-g-subjects-achievements-moods-seasonal-decorative-user-can-pick-a-sticker-and-then-tap-a-date-on-the-calendar-to-place-it-placed-stickers-appear-on-the-calendar-date-cells-stickers-can-be-removed-from-dates",
+      "title": "Build an Sticker Collection panel that displays a browsable grid of all available stickers organized by category (e.g., Subjects, Achievements, Moods, Seasonal, Decorative). User can pick a sticker and then tap a date on the calendar to place it. Placed stickers appear on the calendar date cells. Stickers can be removed from dates.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-vibrant-youthful-and-motivational-visual-theme-across-the-entire-app-use-a-pastel-meets-stationery-aesthetic-with-warm-accent-colors-e-g-coral-mint-soft-yellow-rounded-cards-playful-typography-and-a-layout-reminiscent-of-a-real-physical-planner-journal-ensure-the-design-is-consistent-throughout-all-views",
+      "title": "Apply a vibrant, youthful, and motivational visual theme across the entire app. Use a pastel-meets-stationery aesthetic with warm accent colors (e.g., coral, mint, soft yellow), rounded cards, playful typography, and a layout reminiscent of a real physical planner/journal. Ensure the design is consistent throughout all views.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Study planner with date range March 2026 to February 2027 for Class 10",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "User customization options for personalizing the planner",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Endless sticker collection for decorating the planner",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create a backend data model and API to store planner entries (date, subject, task title, notes, completion status) scoped to the date range March 2026 through February 2027. Support CRUD operations for planner entries.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create a backend data model and API to store user customization settings including planner name/title, selected background theme, color scheme preferences, and font style choice. Support reading and updating these settings.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a backend data model and API to store the user's sticker collection. Each sticker should have an id, name, emoji or image reference, and category. Support adding stickers to the collection, listing all available stickers, and saving sticker placements on specific planner dates (sticker id + date + position).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Generate and render a decorative planner cover/hero banner image used at the top of the app and on the landing/home screen.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Class 10 Study Planner",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

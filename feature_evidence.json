@@ -1,0 +1,109 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-monthly-calendar-view-as-the-main-screen-displaying-the-12-month-span-from-march-2026-to-february-2027-each-date-cell-should-show-task-count-completion-indicators-and-any-stickers-placed-on-that-date-allow-navigation-between-months",
+      "featureTitle": "Build a monthly calendar view as the main screen displaying the 12-month span from March 2026 to February 2027. Each date cell should show task count, completion indicators, and any stickers placed on that date. Allow navigation between months.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-daily-detail-view-that-opens-when-a-user-taps-a-date-cell-it-should-display-all-planner-entries-for-that-date-with-subject-labels-task-titles-notes-and-a-checkbox-for-completion-allow-adding-editing-and-deleting-tasks-for-the-selected-date",
+      "featureTitle": "Build a daily detail view that opens when a user taps a date cell. It should display all planner entries for that date with subject labels, task titles, notes, and a checkbox for completion. Allow adding, editing, and deleting tasks for the selected date.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-customization-panel-where-the-user-can-set-their-planner-s-title-name-choose-a-background-theme-e-g-floral-minimal-galaxy-pastel-select-a-color-scheme-and-pick-a-font-style-changes-should-apply-globally-to-the-planner-ui-and-be-persisted",
+      "featureTitle": "Build a Customization panel where the user can set their planner's title/name, choose a background theme (e.g., floral, minimal, galaxy, pastel), select a color scheme, and pick a font style. Changes should apply globally to the planner UI and be persisted.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProfileSetupModal.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-an-sticker-collection-panel-that-displays-a-browsable-grid-of-all-available-stickers-organized-by-category-e-g-subjects-achievements-moods-seasonal-decorative-user-can-pick-a-sticker-and-then-tap-a-date-on-the-calendar-to-place-it-placed-stickers-appear-on-the-calendar-date-cells-stickers-can-be-removed-from-dates",
+      "featureTitle": "Build an Sticker Collection panel that displays a browsable grid of all available stickers organized by category (e.g., Subjects, Achievements, Moods, Seasonal, Decorative). User can pick a sticker and then tap a date on the calendar to place it. Placed stickers appear on the calendar date cells. Stickers can be removed from dates.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/MonthlyCalendar.tsx",
+        "frontend/src/context/StickerPlacementContext.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-vibrant-youthful-and-motivational-visual-theme-across-the-entire-app-use-a-pastel-meets-stationery-aesthetic-with-warm-accent-colors-e-g-coral-mint-soft-yellow-rounded-cards-playful-typography-and-a-layout-reminiscent-of-a-real-physical-planner-journal-ensure-the-design-is-consistent-throughout-all-views",
+      "featureTitle": "Apply a vibrant, youthful, and motivational visual theme across the entire app. Use a pastel-meets-stationery aesthetic with warm accent colors (e.g., coral, mint, soft yellow), rounded cards, playful typography, and a layout reminiscent of a real physical planner/journal. Ensure the design is consistent throughout all views.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

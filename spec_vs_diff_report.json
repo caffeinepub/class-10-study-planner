@@ -1,0 +1,91 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T16:02:19.937Z",
+  "summary": "The diff implements the vast majority of requirements including backend CRUD for planner entries, customization settings, sticker collection/placements, monthly calendar view, daily detail view, customization panel, sticker collection panel, visual theme, and planner cover image. A few specific acceptance criteria have gaps worth noting.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Entries can be created, read, updated, and deleted via the actor interface.",
+      "reason": "The backend does not expose a true delete operation for planner entries. The frontend workaround uses a '__DELETED__' marker in the notes field via updatePlannerEntry, which is a client-side hack rather than a proper backend delete API. The actor interface lacks a deletePlannerEntry function.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "requirement": "Image is served from frontend/public/assets/generated.",
+      "reason": "The diff references the image at '/assets/generated/planner-cover.dim_1200x400.png' in multiple components, but no actual image file is listed among the added files. The generated image file itself is not included in the diff.",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/LoginScreen.tsx"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "requirement": "User can remove a sticker from a date by long-pressing or tapping a remove icon on the placed sticker.",
+      "reason": "The diff does not show any sticker removal UI on calendar date cells. No remove icon or long-press handler is visible in MonthlyCalendar or DayCell components. The backend supports removal but the frontend UI for it is not evidenced.",
+      "evidence": [
+        "frontend/src/components/MonthlyCalendar.tsx",
+        "frontend/src/context/StickerPlacementContext.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "PlannerStats component showing total tasks, completed tasks, subjects count, and overall progress percentage.",
+      "reason": "The build request does not mention a stats or dashboard widget. This is an extra feature not requested.",
+      "evidence": [
+        "frontend/src/components/PlannerStats.tsx",
+        "frontend/src/App.tsx"
+      ]
+    },
+    {
+      "description": "ProfileSetupModal requiring the user to enter their name on first login.",
+      "reason": "The build request specifies a single-user planner with no mention of a user profile setup or name entry flow beyond the customization planner title.",
+      "evidence": [
+        "frontend/src/components/ProfileSetupModal.tsx",
+        "frontend/src/App.tsx"
+      ]
+    },
+    {
+      "description": "User profile with a name field stored separately in the backend with its own CRUD methods.",
+      "reason": "REQ-2 covers customization settings only. A separate UserProfile entity with a name field and dedicated backend methods was not requested.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    }
+  ],
+  "confidence": 0.8,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AppHeader.tsx",
+    "frontend/src/components/CustomizationPanel.tsx",
+    "frontend/src/components/DailyDetailView.tsx",
+    "frontend/src/components/LoginScreen.tsx",
+    "frontend/src/components/MonthlyCalendar.tsx",
+    "frontend/src/components/PlannerStats.tsx",
+    "frontend/src/components/ProfileSetupModal.tsx",
+    "frontend/src/components/StickerCollectionPanel.tsx",
+    "frontend/src/components/TaskForm.tsx",
+    "frontend/src/context/CustomizationContext.tsx",
+    "frontend/src/context/StickerPlacementContext.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/seedStickers.ts",
+    "frontend/src/lib/stickers.ts",
+    "frontend/src/main.tsx",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
